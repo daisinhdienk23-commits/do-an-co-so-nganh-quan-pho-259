@@ -1,0 +1,20 @@
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do an CSN quan pho 259.csproj.AssemblyReference.cache
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do_an_co_so_nganh_259.Form1.resources
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do_an_co_so_nganh_259.frmLogin.resources
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do_an_CSN_quan_pho_259.Properties.Resources.resources
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do an CSN quan pho 259.csproj.GenerateResource.cache
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do an CSN quan pho 259.csproj.CoreCompileInputs.cache
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Do an CSN quan pho 259.exe.config
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Do an CSN quan pho 259.exe
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Do an CSN quan pho 259.pdb
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Bunifu.Licensing.dll
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Guna.UI2.dll
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Newtonsoft.Json.dll
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\System.CodeDom.dll
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\Newtonsoft.Json.xml
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\bin\Debug\System.CodeDom.xml
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do an CS.1FEAC145.Up2Date
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do an CSN quan pho 259.exe
+C:\Users\dai\Desktop\doancsn\Do an CSN quan pho 259\Do an CSN quan pho 259\obj\Debug\Do an CSN quan pho 259.pdb
